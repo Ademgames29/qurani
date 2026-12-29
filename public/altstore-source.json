@@ -1,0 +1,37 @@
+{
+  "name": "قرآني — مصدر AltStore و SideStore",
+  "identifier": "com.qurani.smartlock.source",
+  "subtitle": "تطبيق قرآني للختمة والقفل الذكي",
+  "description": "مصدر متوافق مع AltStore و SideStore لتثبيت تطبيق قرآني على iPhone و iPad بعد رفعه على نطاقك الثابت وبناء ملف IPA عبر Xcode.",
+  "iconURL": "https://YOUR_DOMAIN.com/pwa-512x512.png",
+  "website": "https://YOUR_DOMAIN.com/download.html",
+  "tintColor": "#1E4D3B",
+  "apps": [
+    {
+      "name": "قرآني — رفيق الختمة والقفل الذكي",
+      "bundleIdentifier": "com.qurani.smartlock.app",
+      "developerName": "Qurani Smart Lock",
+      "subtitle": "قراءة القرآن، التفسير، القراء الـ 8، وتتبع الختمة الذكي",
+      "localizedDescription": "تطبيق جوال هادئ يربط استخدام الجوال وتصفح التطبيقات بورد قرآني متسلسل مع مؤقت قراءة وتفسير يومي و8 قراء صوتيين وتتبع ذكي للختمة.",
+      "iconURL": "https://YOUR_DOMAIN.com/pwa-512x512.png",
+      "tintColor": "#1E4D3B",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-29",
+          "localizedDescription": "الإصدار الأول الكامل للآيفون مع تشغيل الصوتيات في الخلفية والعمل دون إنترنت.",
+          "downloadURL": "https://YOUR_DOMAIN.com/releases/Qurani.ipa",
+          "size": 1500000,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
